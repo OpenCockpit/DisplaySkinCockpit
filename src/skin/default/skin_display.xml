@@ -420,6 +420,12 @@
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,165" source="entry" transparent="1" zPosition="2"/>
 	</screen>
+	<screen name="VIXSwapSummary" position="fill" resolution="396,240">
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
+		<widget font="FdLcD;45" halign="center" noWrap="1" options="movetype=running,startpoint=0,direction=left,steptime=80,repeat=3,always=0,oneshot=1,startdelay=3000,wrap" position="0,65" render="RunningText" size="392,115" source="parent.swapname_summary" transparent="1" valign="center" zPosition="1"/>
+		<widget font="FdLcD;30" halign="center" position="0,180" render="Label" size="392,60" source="parent.swapactive_summary" transparent="1" valign="center"/>
+	</screen>
 	<screen name="WizardSummary" position="fill" resolution="396,240">
 		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="text" transparent="1" valign="center"/>
