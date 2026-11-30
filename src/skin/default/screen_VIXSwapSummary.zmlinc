@@ -1,0 +1,35 @@
+# The SWAP manager (VIXSwap, ViX plugin) on the display: its title; the name of the swap (a swap file or the swap partitions, e.g.
+# "/dev/sda2: swap"), running when it is too long for one line; its status at the bottom
+screen:
+  name: "VIXSwapSummary"
+  children:
+    - xmlinc:
+        file: "screenpart_LCDBackground.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - xmlinc:
+        file: "screenpart_LCDTitle.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - widget:
+        font: "$F_medium"
+        halign: "center"
+        noWrap: "1"
+        options: "movetype=running,startpoint=0,direction=left,steptime=80,repeat=3,always=0,oneshot=1,startdelay=3000,wrap"
+        position: "0,65"
+        render: "RunningText"
+        size: "$width,115"
+        source: "parent.swapname_summary"
+        transparent: "1"
+        valign: "center"
+        zPosition: "1"
+    - widget:
+        font: "$F_small"
+        halign: "center"
+        position: "0,180"
+        render: "Label"
+        size: "$width,60"
+        source: "parent.swapactive_summary"
+        valign: "center"

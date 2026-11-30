@@ -1,0 +1,31 @@
+screen:
+  name: "InfoBarMoviePlayerSummary"
+  children:
+    - xmlinc:
+        file: "screenpart_LCDBackground.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - widget:
+        font: "$F_big"
+        halign: "center"
+        position: "0,0"
+        render: "Label"
+        size: "$width,130"
+        source: "session.CurrentService"
+        valign: "center"
+        zPosition: "2"
+        children:
+          - convert:
+              type: "ServiceName"
+              text: "Name"
+    - xmlinc:
+        file: "screenpart_LCDInfoBarMovieProgress.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - xmlinc:
+        file: "screenpart_LCDInfoBarMovieEndRemaining.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

@@ -1,5 +1,0 @@
-screen:
-  name: "GraphicalInfoBarEPGSummary"
-  children:
-    - xmlinc:
-        file: "screenpart_GraphicalEPGPIGSummary.ymlinc"

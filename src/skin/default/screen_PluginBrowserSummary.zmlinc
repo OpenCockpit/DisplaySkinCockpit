@@ -1,0 +1,30 @@
+screen:
+  name: "PluginBrowserSummary"
+  children:
+    - xmlinc:
+        file: "screenpart_LCDBackground.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - xmlinc:
+        file: "screenpart_LCDTitle.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - widget:
+        font: "$F_medium"
+        halign: "center"
+        noWrap: "1"
+        position: "0,65"
+        render: "Label"
+        size: "$width,65"
+        source: "entry"
+        zPosition: "2"
+    - widget:
+        font: "$F_small"
+        halign: "center"
+        position: "0,130"
+        render: "Label"
+        size: "$width,110"
+        source: "desc"
+        zPosition: "2"

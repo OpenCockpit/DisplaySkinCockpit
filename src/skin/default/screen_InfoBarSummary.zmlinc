@@ -1,0 +1,28 @@
+screen:
+  name: "InfoBarSummary"
+  children:
+    - xmlinc:
+        file: "screenpart_LCDBackground.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - xmlinc:
+        file: "screenpart_LCDInfoBarProgramName.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - xmlinc:
+        file: "screenpart_LCDInfoBarProgress.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - xmlinc:
+        file: "screenpart_LCDInfoBarRemainingTime.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - xmlinc:
+        file: "screenpart_LCDInfoBarStartEndTime.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

@@ -1,0 +1,20 @@
+screen:
+  name: "MovieContextMenuSummary"
+  children:
+    - xmlinc:
+        file: "screenpart_LCDBackground.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - xmlinc:
+        file: "screenpart_LCDTitle.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - widget:
+        font: "$F_medium"
+        halign: "center"
+        position: "0,65"
+        render: "Label"
+        size: "$width,175"
+        source: "selected"

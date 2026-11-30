@@ -1,0 +1,8 @@
+screen:
+  name: "GraphicalEPGPIGSummary"
+  children:
+    - xmlinc:
+        file: "screenpart_GraphicalEPGPIGSummary.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

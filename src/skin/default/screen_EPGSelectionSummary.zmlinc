@@ -1,0 +1,23 @@
+screen:
+  name: "EPGSelectionSummary"
+  children:
+    - xmlinc:
+        file: "screenpart_LCDBackground.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - xmlinc:
+        file: "screenpart_LCDEPGChannelName.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - xmlinc:
+        file: "screenpart_LCDEPGProgress.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - xmlinc:
+        file: "screenpart_LCDEPGRemainingTime.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
