@@ -24,22 +24,22 @@
 		<color color="#000000" name="WindowTitleBackground"/>
 	</windowstyle>
 	<screen name="AboutSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;45" halign="center" position="0,0" render="Label" size="392,215" source="AboutText" transparent="1" valign="center" zPosition="2"/>
 	</screen>
 	<screen name="AutoTimerOverviewSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,175" source="entry" transparent="1" zPosition="1"/>
 	</screen>
 	<screen name="ChannelSelectionRadioSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;45" halign="center" position="0,0" render="Label" size="392,240" source="parent.RdsDecoder" transparent="1" valign="center" zPosition="2">
 			<convert type="RdsInfo">RtpText</convert>
 		</widget>
 	</screen>
 	<screen name="ChannelSelectionSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" options="movetype=running,startpoint=0,direction=left,steptime=80,repeat=3,always=0,oneshot=1,startdelay=6000,wrap" position="0,0" render="RunningText" size="392,130" source="parent.ServiceEvent" transparent="1" valign="center" zPosition="2">
 			<convert type="ServiceName">Name</convert>
 		</widget>
@@ -56,17 +56,17 @@
 		</widget>
 	</screen>
 	<screen name="ChoiceBoxSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,165" source="parent.summary_selection" transparent="1" zPosition="2"/>
 	</screen>
 	<screen name="CommitInfoSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,165" source="commitText" transparent="1" zPosition="2"/>
 	</screen>
 	<screen name="DVDSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" noWrap="1" position="0,0" render="Label" size="392,70" source="session.CurrentService" transparent="1" valign="center" zPosition="2">
 			<convert type="ServiceName">Name</convert>
 		</widget>
@@ -82,7 +82,7 @@
 		</widget>
 	</screen>
 	<screen name="EMCSelectionSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;45" halign="center" position="0,0" render="Label" size="392,170" source="parent.Service" transparent="1" valign="center" zPosition="2">
 			<convert type="ServiceName">Name</convert>
 		</widget>
@@ -95,7 +95,7 @@
 		</widget>
 	</screen>
 	<screen name="EPGSelectionMultiSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,130" source="parent.Service" transparent="1" valign="center" zPosition="2">
 			<convert type="ServiceName">Name</convert>
 		</widget>
@@ -112,7 +112,7 @@
 		</widget>
 	</screen>
 	<screen name="EPGSelectionSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,130" source="parent.Service" transparent="1" valign="center" zPosition="2">
 			<convert type="ServiceName">Name</convert>
 		</widget>
@@ -129,17 +129,17 @@
 		</widget>
 	</screen>
 	<screen name="EventViewSimpleSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" position="0,65" render="Label" size="392,175" source="parent.summary_description" transparent="1"/>
 	</screen>
 	<screen name="EventViewSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" position="0,65" render="Label" size="392,175" source="parent.summary_description" transparent="1"/>
 	</screen>
 	<screen name="GraphicalEPGPIGSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,130" source="parent.Service" transparent="1" valign="center" zPosition="2">
 			<convert type="ServiceName">Name</convert>
 		</widget>
@@ -156,7 +156,7 @@
 		</widget>
 	</screen>
 	<screen name="GraphicalEPGSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,130" source="parent.Service" transparent="1" valign="center" zPosition="2">
 			<convert type="ServiceName">Name</convert>
 		</widget>
@@ -173,7 +173,7 @@
 		</widget>
 	</screen>
 	<screen name="GraphicalInfoBarEPGSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,130" source="parent.Service" transparent="1" valign="center" zPosition="2">
 			<convert type="ServiceName">Name</convert>
 		</widget>
@@ -190,11 +190,11 @@
 		</widget>
 	</screen>
 	<screen name="IMDbLCDScreen" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<eLabel font="FdLcD;45" halign="center" position="0,0" size="392,240" text="IMDB Search" valign="center"/>
 	</screen>
 	<screen name="InfoBarMoviePlayerSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,130" source="session.CurrentService" transparent="1" valign="center" zPosition="2">
 			<convert type="ServiceName">Name</convert>
 		</widget>
@@ -209,7 +209,7 @@
 		</widget>
 	</screen>
 	<screen name="InfoBarSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,130" source="session.Event_Now" transparent="1" valign="center" zPosition="2">
 			<convert type="EventName">Name</convert>
 		</widget>
@@ -226,7 +226,7 @@
 		</widget>
 	</screen>
 	<screen name="InputDeviceSelectionSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget position="0,65" render="Listbox" scrollbarMode="showNever" size="392,160" source="parent.list" transparent="1">
 			<convert type="TemplatedMultiContent">
@@ -241,7 +241,7 @@
 		</widget>
 	</screen>
 	<screen name="JobViewSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="left" position="0,0" render="Label" size="392,65" source="parent.summary_job_name" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="left" position="0,65" render="Label" size="392,65" source="parent.summary_job_task" transparent="1" valign="center" zPosition="2"/>
 		<widget borderColor="FdLcdAmber" borderWidth="2" position="0,130" render="Progress" size="392,65" source="parent.summary_job_progress" transparent="1" zPosition="3"/>
@@ -250,17 +250,17 @@
 		</widget>
 	</screen>
 	<screen name="LanguageSelectionSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,175" source="summarylangsel" transparent="1" zPosition="2"/>
 		<widget alphatest="blend" name="flag" position="155,160" scale="1" size="90,60" transparent="1" zPosition="100"/>
 	</screen>
 	<screen name="LanguageWizardSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.summarytext" transparent="1" valign="center" zPosition="2"/>
 	</screen>
 	<screen name="MediaPlayerLCDScreen" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;45" halign="left" name="text1" noWrap="1" position="0,0" size="392,70" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;30" halign="left" name="text3" noWrap="1" position="0,70" size="392,35" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;30" halign="left" name="text4" noWrap="1" position="0,105" size="392,35" transparent="1" valign="center" zPosition="2"/>
@@ -275,34 +275,34 @@
 		</widget>
 	</screen>
 	<screen name="MenuSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,175" source="parent.menu" transparent="1" zPosition="2">
 			<convert type="StringListSelection"/>
 		</widget>
 	</screen>
 	<screen name="MessageBoxSimpleSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;30" halign="center" position="0,0" render="Label" size="392,180" source="parent.Text" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" noWrap="1" position="0,180" render="Label" size="392,60" source="parent.selectedChoice" transparent="1" valign="center" zPosition="2"/>
 	</screen>
 	<screen name="MessageBoxSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;30" halign="center" position="0,0" render="Label" size="392,180" source="parent.Text" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" noWrap="1" position="0,180" render="Label" size="392,60" source="parent.selectedChoice" transparent="1" valign="center" zPosition="2"/>
 	</screen>
 	<screen name="MessageBoxWizardSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;30" halign="center" position="0,0" render="Label" size="392,180" source="parent.Text" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" noWrap="1" position="0,180" render="Label" size="392,60" source="parent.selectedChoice" transparent="1" valign="center" zPosition="2"/>
 	</screen>
 	<screen name="MovieContextMenuSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,175" source="selected" transparent="1"/>
 	</screen>
 	<screen name="MovieSelectionSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;45" halign="center" position="0,0" render="Label" size="392,170" source="name" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;60" halign="left" position="0,170" render="Label" size="300,70" source="parent.Service" transparent="1" valign="center">
 			<convert type="COCMovieInfo">FileSize</convert>
@@ -313,13 +313,13 @@
 		</widget>
 	</screen>
 	<screen name="NetworkServicesSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,115" source="status_summary" transparent="1" valign="center" zPosition="1"/>
 		<widget font="FdLcD;30" halign="center" position="0,180" render="Label" size="392,60" source="autostartstatus_summary" transparent="1" valign="center"/>
 	</screen>
 	<screen name="NimSelectionSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget position="0,65" render="Listbox" scrollbarMode="showNever" size="392,160" source="parent.nimlist" transparent="1">
 			<convert type="TemplatedMultiContent">
@@ -334,25 +334,25 @@
 		</widget>
 	</screen>
 	<screen name="NumberZapSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.servicename_summary" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;80" halign="center" position="0,65" render="Label" size="392,175" source="parent.number_summary" transparent="1" valign="center" zPosition="2"/>
 	</screen>
 	<screen name="PackageManagerSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,160" source="parent.list" transparent="1">
 			<convert type="StringListSelection"/>
 		</widget>
 	</screen>
 	<screen name="PluginBrowserSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" noWrap="1" position="0,65" render="Label" size="392,65" source="entry" transparent="1" zPosition="2"/>
 		<widget font="FdLcD;30" halign="center" position="0,130" render="Label" size="392,110" source="desc" transparent="1" zPosition="2"/>
 	</screen>
 	<screen name="PowerTimerEditListSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;30" halign="center" noWrap="1" position="0,65" render="Label" size="392,40" source="timertype" transparent="1" valign="center"/>
 		<widget font="FdLcD;30" halign="center" position="0,105" render="Label" size="392,40" source="time" transparent="1" valign="center"/>
@@ -360,31 +360,31 @@
 		<widget font="FdLcD;30" halign="center" position="0,185" render="Label" size="392,40" source="state" transparent="1" valign="center"/>
 	</screen>
 	<screen name="RdsInfoDisplaySummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;45" halign="center" position="0,0" render="Label" size="392,240" source="message" transparent="1" valign="center" zPosition="2"/>
 	</screen>
 	<screen name="ScreenSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;45" halign="center" position="0,0" render="Label" size="392,215" source="Title" transparent="1"/>
 	</screen>
 	<screen name="ServiceInfoSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;45" noWrap="1" position="0,0" render="Label" size="392,215" source="info" transparent="1"/>
 	</screen>
 	<screen name="ServiceScanSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" name="Title" position="0,0" render="Label" size="392,65" transparent="1" valign="center"/>
 		<widget borderColor="FdLcdAmber" borderWidth="2" name="scan_progress" position="0,180" size="392,60" transparent="1"/>
 		<widget font="FdLcD;45" name="Service" position="0,65" size="392,115" transparent="1"/>
 	</screen>
 	<screen name="SetupSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" noWrap="1" position="0,0" render="Label" size="392,65" source="SetupTitle" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" noWrap="1" position="0,65" render="Label" size="392,55" source="SetupEntry" transparent="1" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,120" render="Label" size="392,115" source="SetupValue" transparent="1" valign="center" zPosition="2"/>
 	</screen>
 	<screen name="SkinSelectorSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,115" source="Name" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;30" halign="center" position="0,180" render="Label" size="392,60" source="value" transparent="1" zPosition="2"/>
@@ -395,7 +395,7 @@
 		</widget>
 	</screen>
 	<screen name="TimerEditListSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" noWrap="1" position="0,0" render="Label" size="392,65" source="service" transparent="1" valign="center"/>
 		<widget font="FdLcD;30" halign="center" position="0,65" render="Label" size="392,40" source="name" transparent="1" valign="center"/>
 		<widget font="FdLcD;30" halign="center" position="0,105" render="Label" size="392,40" source="time" transparent="1" valign="center"/>
@@ -403,31 +403,31 @@
 		<widget font="FdLcD;30" halign="center" position="0,185" render="Label" size="392,40" source="state" transparent="1" valign="center"/>
 	</screen>
 	<screen name="UpdatePluginSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,115" source="parent.package" transparent="1"/>
 		<widget font="FdLcD;30" halign="center" position="0,180" render="Label" size="392,60" source="parent.status" transparent="1" valign="center"/>
 	</screen>
 	<screen name="VideoWizardSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="text" transparent="1" valign="center"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,175" source="parent.list" transparent="1">
 			<convert type="StringListSelection"/>
 		</widget>
 	</screen>
 	<screen name="VirtualKeyBoardSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,165" source="entry" transparent="1" zPosition="2"/>
 	</screen>
 	<screen name="VIXSwapSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="parent.title" transparent="1" valign="center" zPosition="2"/>
 		<widget font="FdLcD;45" halign="center" noWrap="1" options="movetype=running,startpoint=0,direction=left,steptime=80,repeat=3,always=0,oneshot=1,startdelay=3000,wrap" position="0,65" render="RunningText" size="392,115" source="parent.swapname_summary" transparent="1" valign="center" zPosition="1"/>
 		<widget font="FdLcD;30" halign="center" position="0,180" render="Label" size="392,60" source="parent.swapactive_summary" transparent="1" valign="center"/>
 	</screen>
 	<screen name="WizardSummary" position="fill" resolution="396,240">
-		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="396,240" zPosition="-10"/>
+		<ePixmap alphatest="on" pixmap="~/display_bg.png" position="0,0" size="392,240" zPosition="-10"/>
 		<widget font="FdLcD;55" halign="center" position="0,0" render="Label" size="392,65" source="text" transparent="1" valign="center"/>
 		<widget font="FdLcD;45" halign="center" position="0,65" render="Label" size="392,175" source="parent.list" transparent="1">
 			<convert type="StringListSelection"/>
