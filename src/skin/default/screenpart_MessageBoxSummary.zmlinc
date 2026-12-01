@@ -1,7 +1,7 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- xmlinc:
-    file: "screenpart_LCDBackground.ymlinc"
+- include:
+    file: "screenpart_LCDBackground"
     position: "0,0"
     width: "$width"
     height: "$height"

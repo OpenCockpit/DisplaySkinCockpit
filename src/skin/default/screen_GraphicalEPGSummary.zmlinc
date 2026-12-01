@@ -1,23 +1,23 @@
 screen:
   name: "GraphicalEPGSummary"
   children:
-    - xmlinc:
-        file: "screenpart_LCDBackground.ymlinc"
+    - include:
+        file: "screenpart_LCDBackground"
         position: "0,0"
         width: "$width"
         height: "$height"
-    - xmlinc:
-        file: "screenpart_LCDEPGChannelName.ymlinc"
+    - include:
+        file: "screenpart_LCDEPGChannelName"
         position: "0,0"
         width: "$width"
         height: "$height"
-    - xmlinc:
-        file: "screenpart_LCDEPGProgress.ymlinc"
+    - include:
+        file: "screenpart_LCDEPGProgress"
         position: "0,0"
         width: "$width"
         height: "$height"
-    - xmlinc:
-        file: "screenpart_LCDEPGRemainingTime.ymlinc"
+    - include:
+        file: "screenpart_LCDEPGRemainingTime"
         position: "0,0"
         width: "$width"
         height: "$height"

@@ -1,5 +1,5 @@
 # The defaults of a display skin (the skin of the LCD, DisplaySkinCockpit): what an element that does not set an attribute itself gets, written
-# like defaults.ymlinc of the main skins, which a display skin does not include (it sets the window frame and a 1920x1080 resolution).
+# like defaults.zmlinc of the main skins, which a display skin does not include (it sets the window frame and a 1920x1080 resolution).
 # An element that sets an attribute keeps its own value.
 
 - defaults:

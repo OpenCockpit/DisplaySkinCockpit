@@ -1,8 +1,8 @@
 screen:
   name: "EventViewSimpleSummary"
   children:
-    - xmlinc:
-        file: "screenpart_EventViewSimpleSummary.ymlinc"
+    - include:
+        file: "screenpart_EventViewSimpleSummary"
         position: "0,0"
         width: "$width"
         height: "$height"

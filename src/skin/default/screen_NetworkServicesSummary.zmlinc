@@ -1,13 +1,13 @@
 screen:
   name: "NetworkServicesSummary"
   children:
-    - xmlinc:
-        file: "screenpart_LCDBackground.ymlinc"
+    - include:
+        file: "screenpart_LCDBackground"
         position: "0,0"
         width: "$width"
         height: "$height"
-    - xmlinc:
-        file: "screenpart_LCDTitle.ymlinc"
+    - include:
+        file: "screenpart_LCDTitle"
         position: "0,0"
         width: "$width"
         height: "$height"

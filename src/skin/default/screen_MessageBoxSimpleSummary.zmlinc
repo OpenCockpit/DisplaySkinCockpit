@@ -1,8 +1,8 @@
 screen:
   name: "MessageBoxSimpleSummary"
   children:
-    - xmlinc:
-        file: "screenpart_MessageBoxSummary.ymlinc"
+    - include:
+        file: "screenpart_MessageBoxSummary"
         position: "0,0"
         width: "$width"
         height: "$height"

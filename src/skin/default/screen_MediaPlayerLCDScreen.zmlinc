@@ -1,8 +1,8 @@
 screen:
   name: "MediaPlayerLCDScreen"
   children:
-    - xmlinc:
-        file: "screenpart_LCDBackground.ymlinc"
+    - include:
+        file: "screenpart_LCDBackground"
         position: "0,0"
         width: "$width"
         height: "$height"
@@ -37,13 +37,13 @@ screen:
         transparent: "1"
         valign: "center"
         zPosition: "2"
-    - xmlinc:
-        file: "screenpart_LCDInfoBarMovieProgress.ymlinc"
+    - include:
+        file: "screenpart_LCDInfoBarMovieProgress"
         position: "0,0"
         width: "$width"
         height: "$height"
-    - xmlinc:
-        file: "screenpart_LCDInfoBarMovieEndRemaining.ymlinc"
+    - include:
+        file: "screenpart_LCDInfoBarMovieEndRemaining"
         position: "0,0"
         width: "$width"
         height: "$height"

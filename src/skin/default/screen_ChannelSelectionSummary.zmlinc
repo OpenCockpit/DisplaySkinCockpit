@@ -1,23 +1,23 @@
 screen:
   name: "ChannelSelectionSummary"
   children:
-    - xmlinc:
-        file: "screenpart_LCDBackground.ymlinc"
+    - include:
+        file: "screenpart_LCDBackground"
         position: "0,0"
         width: "$width"
         height: "$height"
-    - xmlinc:
-        file: "screenpart_LCDChannelSelectionChannelName.ymlinc"
+    - include:
+        file: "screenpart_LCDChannelSelectionChannelName"
         position: "0,0"
         width: "$width"
         height: "$height"
-    - xmlinc:
-        file: "screenpart_LCDChannelSelectionProgress.ymlinc"
+    - include:
+        file: "screenpart_LCDChannelSelectionProgress"
         position: "0,0"
         width: "$width"
         height: "$height"
-    - xmlinc:
-        file: "screenpart_LCDChannelSelectionRemainingTime.ymlinc"
+    - include:
+        file: "screenpart_LCDChannelSelectionRemainingTime"
         position: "0,0"
         width: "$width"
         height: "$height"
