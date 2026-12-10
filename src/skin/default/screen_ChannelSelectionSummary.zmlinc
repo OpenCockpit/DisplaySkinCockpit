@@ -1,0 +1,38 @@
+screen:
+  name: "ChannelSelectionSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - table:
+        width: "$width"
+        height: "$height"
+        columns: ["*"]
+        rows: [130, 20, "*"]
+        padding: "0,4,0,0"
+        spacing: "0,10"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDChannelSelectionChannelName"
+                        width: "e"
+                        height: "e"
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDProgress"
+                        source: "parent.ServiceEvent"
+                        width: "e"
+                        height: "e"
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDChannelSelectionRemainingTime"
+                        width: "e"
+                        height: "e"

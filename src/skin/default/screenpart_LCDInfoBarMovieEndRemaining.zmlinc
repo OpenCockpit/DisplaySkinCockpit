@@ -1,0 +1,26 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    font: "$F_bigger"
+    halign: "left"
+    position: "0,0"
+    size: "230,$height"
+    render: "Label"
+    source: "session.CurrentService"
+    valign: "center"
+    children:
+      - convert:
+          type: "COCServicePosition"
+          text: "EndTime,ShowNoSeconds"
+- widget:
+    font: "$F_bigger"
+    halign: "right"
+    position: "230,0"
+    size: "$width-230,$height"
+    render: "Label"
+    source: "session.CurrentService"
+    valign: "center"
+    children:
+      - convert:
+          type: "COCServicePosition"
+          text: "Remaining,ShowNoSeconds"

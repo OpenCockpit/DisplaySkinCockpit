@@ -1,0 +1,13 @@
+screen:
+  name: "VideoWizardSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - include:
+        file: "screenpart_WizardSummary"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

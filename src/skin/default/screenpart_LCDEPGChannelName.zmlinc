@@ -1,0 +1,15 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    font: "$F_big"
+    halign: "center"
+    position: "0,0"
+    size: "$width,$height"
+    render: "Label"
+    source: "parent.Service"
+    valign: "center"
+    zPosition: "2"
+    children:
+      - convert:
+          type: "ServiceName"
+          text: "Name"

@@ -1,0 +1,29 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [65, "*"]
+    padding: "0,4,0,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "$F_big"
+                    halign: "center"
+                    render: "Label"
+                    source: "text"
+                    valign: "center"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "$F_medium"
+                    halign: "center"
+                    render: "Label"
+                    source: "parent.list"
+                    children:
+                      - convert:
+                          type: "StringListSelection"

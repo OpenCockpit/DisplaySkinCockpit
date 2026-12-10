@@ -1,0 +1,8 @@
+screen:
+  name: "GraphicalInfoBarEPGSummary"
+  children:
+    - include:
+        file: "screenpart_GraphicalEPGPIGSummary"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

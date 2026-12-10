@@ -1,0 +1,17 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    font: "$F_bigger"
+    halign: "right"
+    position: "200,0"
+    size: "$width-200,$height"
+    render: "Label"
+    source: "session.Event_Now"
+    valign: "center"
+    children:
+      - convert:
+          type: "EventTime"
+          text: "Remaining"
+      - convert:
+          type: "RemainingToText"
+          text: "VFDOnlyMinutes"

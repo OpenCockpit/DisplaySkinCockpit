@@ -1,0 +1,39 @@
+screen:
+  name: "LanguageSelectionSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - table:
+        width: "$width"
+        height: "$height"
+        columns: ["*"]
+        rows: [65, "*"]
+        padding: "0,4,0,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDTitle"
+                        width: "e"
+                        height: "e"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_medium"
+                        halign: "center"
+                        render: "Label"
+                        source: "summarylangsel"
+                        zPosition: "2"
+                    - widget:
+                        alphatest: "blend"
+                        name: "flag"
+                        position: "151,95"
+                        size: "90,60"
+                        scale: "1"
+                        transparent: "1"
+                        zPosition: "100"

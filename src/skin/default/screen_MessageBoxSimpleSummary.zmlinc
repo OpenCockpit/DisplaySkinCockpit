@@ -1,0 +1,8 @@
+screen:
+  name: "MessageBoxSimpleSummary"
+  children:
+    - include:
+        file: "screenpart_MessageBoxSummary"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

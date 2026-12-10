@@ -1,0 +1,38 @@
+screen:
+  name: "EPGSelectionSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - table:
+        width: "$width"
+        height: "$height"
+        columns: ["*"]
+        rows: [130, 20, "*"]
+        padding: "0,4,0,0"
+        spacing: "0,10"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDEPGChannelName"
+                        width: "e"
+                        height: "e"
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDProgress"
+                        source: "parent.Event"
+                        width: "e"
+                        height: "e"
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDEPGRemainingTime"
+                        width: "e"
+                        height: "e"

@@ -1,0 +1,63 @@
+screen:
+  name: "DVDSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - table:
+        width: "$width"
+        height: "$height"
+        columns: ["*"]
+        rows: [70, 65, 5, 20, 10, "*"]
+        padding: "0,4,0,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_big"
+                        halign: "center"
+                        noWrap: "1"
+                        render: "Label"
+                        source: "session.CurrentService"
+                        valign: "center"
+                        zPosition: "2"
+                        children:
+                          - convert:
+                              type: "ServiceName"
+                              text: "Name"
+          - row:
+              - cell:
+                  children:
+                    # the chapter of the DVD (Label of DVDSummary, set by the DVD player)
+                    - widget:
+                        font: "$F_medium"
+                        halign: "center"
+                        name: "Chapter"
+                        noWrap: "1"
+                        transparent: "1"
+                        valign: "center"
+                        zPosition: "2"
+          - row:
+              - cell: {}
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDProgress"
+                        source: "session.CurrentService"
+                        convert_type: "ServicePosition"
+                        convert_text: "VFDPosition"
+                        width: "e"
+                        height: "e"
+          - row:
+              - cell: {}
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDInfoBarMovieEndRemaining"
+                        width: "e"
+                        height: "e"

@@ -1,0 +1,41 @@
+screen:
+  name: "ServiceScanSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - table:
+        width: "$width"
+        height: "$height"
+        columns: ["*"]
+        rows: [65, 115, "*"]
+        padding: "0,4,0,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_big"
+                        halign: "center"
+                        name: "Title"
+                        render: "Label"
+                        valign: "center"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_medium"
+                        name: "Service"
+                        transparent: "1"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        borderColor: "FdLcdWhite"
+                        borderWidth: "2"
+                        cornerRadius: "$radius_bar_lcd"
+                        foregroundColor: "md_primary"
+                        name: "scan_progress"
+                        transparent: "1"

@@ -1,0 +1,8 @@
+screen:
+  name: "EventViewSimpleSummary"
+  children:
+    - include:
+        file: "screenpart_EventViewSimpleSummary"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

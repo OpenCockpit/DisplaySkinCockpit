@@ -1,0 +1,35 @@
+screen:
+  name: "NumberZapSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - table:
+        width: "$width"
+        height: "$height"
+        columns: ["*"]
+        rows: [65, "*"]
+        padding: "0,4,0,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_big"
+                        halign: "center"
+                        render: "Label"
+                        source: "parent.servicename_summary"
+                        valign: "center"
+                        zPosition: "2"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_huge"
+                        halign: "center"
+                        render: "Label"
+                        source: "parent.number_summary"
+                        valign: "center"
+                        zPosition: "2"
