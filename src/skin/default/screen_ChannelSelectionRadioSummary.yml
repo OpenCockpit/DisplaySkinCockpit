@@ -1,0 +1,27 @@
+screen:
+  name: "ChannelSelectionRadioSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        size: "$size"
+    - table:
+        size: "$size"
+        columns: ["*"]
+        rows: ["*"]
+        padding: "0,4,0,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_medium"
+                        halign: "center"
+                        render: "Label"
+                        source: "parent.RdsDecoder"
+                        valign: "center"
+                        zPosition: "2"
+                        children:
+                          - convert:
+                              type: "RdsInfo"
+                              text: "RtpText"

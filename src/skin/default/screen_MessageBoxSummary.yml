@@ -1,0 +1,7 @@
+screen:
+  name: "MessageBoxSummary"
+  children:
+    - include:
+        file: "screenpart_MessageBoxSummary"
+        position: "0,0"
+        size: "$size"

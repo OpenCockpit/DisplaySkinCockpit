@@ -1,0 +1,30 @@
+- param: {name: "size"}
+- widget:
+    font: "$F_bigger"
+    halign: "left"
+    size: "200,$height"
+    render: "Label"
+    source: "parent.ServiceEvent"
+    valign: "center"
+    children:
+      - convert:
+          type: "EventTime"
+          text: "StartTime"
+      - convert:
+          type: "ClockToText"
+          text: "Format:%H:%M"
+- widget:
+    font: "$F_bigger"
+    halign: "right"
+    position: "200,0"
+    size: "$width-200,$height"
+    render: "Label"
+    source: "parent.ServiceEvent"
+    valign: "center"
+    children:
+      - convert:
+          type: "EventTime"
+          text: "Remaining"
+      - convert:
+          type: "RemainingToText"
+          text: "VFDOnlyMinutes"

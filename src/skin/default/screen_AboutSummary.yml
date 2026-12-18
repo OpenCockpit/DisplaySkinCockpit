@@ -1,0 +1,25 @@
+screen:
+  name: "AboutSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        size: "$size"
+    - table:
+        size: "$size"
+        columns: ["*"]
+        rows: ["*", 25]
+        padding: "0,4,0,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_medium"
+                        halign: "center"
+                        render: "Label"
+                        source: "AboutText"
+                        valign: "center"
+                        zPosition: "2"
+          - row:
+              - cell: {}

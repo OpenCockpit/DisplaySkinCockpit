@@ -1,0 +1,40 @@
+screen:
+  name: "NimSelectionSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        size: "$size"
+    - table:
+        size: "$size"
+        columns: ["*"]
+        rows: [65, 160]
+        padding: "0,4,0,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDTitle"
+                        size: "e,e"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        render: "Listbox"
+                        scrollbarMode: "showNever"
+                        source: "parent.nimlist"
+                        transparent: "1"
+                        children:
+                          - convert:
+                              type: "TemplatedMultiContent"
+                              cell:
+                                itemHeight: 80
+                                fonts:
+                                  - "$F_medium"
+                                fields:
+                                  - text:
+                                      position: "0,0"
+                                      size: "360,70"
+                                      flags: RT_HALIGN_CENTER|RT_VALIGN_CENTER
+                                      value: 1

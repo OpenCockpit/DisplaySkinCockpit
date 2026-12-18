@@ -1,0 +1,52 @@
+screen:
+  name: "MovieSelectionSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        size: "$size"
+    - table:
+        size: "$size"
+        columns: ["*"]
+        rows: ["*", 70]
+        padding: "0,4,0,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_medium"
+                        halign: "center"
+                        render: "Label"
+                        source: "name"
+                        valign: "center"
+                        zPosition: "2"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_medium"
+                        halign: "left"
+                        size: "196,e"
+                        render: "Label"
+                        source: "parent.Service"
+                        valign: "center"
+                        children:
+                          - convert:
+                              type: "COCMovieInfo"
+                              text: "FileSize"
+                    - widget:
+                        font: "$F_medium"
+                        halign: "right"
+                        position: "196,0"
+                        size: "e-196,e"
+                        render: "Label"
+                        source: "parent.Service"
+                        valign: "center"
+                        children:
+                          - convert:
+                              type: "COCMovieInfo"
+                              text: "MovieDuration"
+                          - convert:
+                              type: "ClockToText"
+                              text: "InMinutes"

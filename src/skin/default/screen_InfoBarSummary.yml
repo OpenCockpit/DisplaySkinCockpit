@@ -1,0 +1,36 @@
+screen:
+  name: "InfoBarSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        size: "$size"
+    - table:
+        size: "$size"
+        columns: ["*"]
+        rows: [130, 20, "*"]
+        padding: "0,4,0,0"
+        spacing: "0,10"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDInfoBarProgramName"
+                        size: "e,e"
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDProgress"
+                        source: "session.Event_Now"
+                        size: "e,e"
+          - row:
+              - cell:
+                  children:
+                    - include:
+                        file: "screenpart_LCDInfoBarRemainingTime"
+                        size: "e,e"
+                    - include:
+                        file: "screenpart_LCDInfoBarStartEndTime"
+                        size: "e,e"

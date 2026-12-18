@@ -1,0 +1,21 @@
+screen:
+  name: "IMDbLCDScreen"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        size: "$size"
+    - table:
+        size: "$size"
+        columns: ["*"]
+        rows: ["*"]
+        padding: "0,4,0,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - eLabel:
+                        font: "$F_medium"
+                        halign: "center"
+                        text: "IMDB Search"
+                        valign: "center"

@@ -1,0 +1,13 @@
+- param: {name: "size"}
+- widget:
+    font: "$F_big"
+    halign: "center"
+    size: "$size"
+    render: "Label"
+    source: "session.Event_Now"
+    valign: "center"
+    zPosition: "2"
+    children:
+      - convert:
+          type: "EventName"
+          text: "Name"

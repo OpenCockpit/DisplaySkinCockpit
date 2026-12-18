@@ -1,0 +1,7 @@
+screen:
+  name: "EPGSelectionMultiSummary"
+  children:
+    - include:
+        file: "screenpart_GraphicalEPGPIGSummary"
+        position: "0,0"
+        size: "$size"

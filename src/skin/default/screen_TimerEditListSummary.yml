@@ -1,0 +1,58 @@
+screen:
+  name: "TimerEditListSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        size: "$size"
+    - table:
+        size: "$size"
+        columns: ["*"]
+        rows: [65, 40, 40, 40, 40]
+        padding: "0,4,0,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_big"
+                        halign: "center"
+                        render: "Label"
+                        source: "service"
+                        valign: "center"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_small"
+                        halign: "center"
+                        render: "Label"
+                        source: "name"
+                        valign: "center"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_small"
+                        halign: "center"
+                        render: "Label"
+                        source: "time"
+                        valign: "center"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_small"
+                        halign: "center"
+                        render: "Label"
+                        source: "duration"
+                        valign: "center"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$F_small"
+                        halign: "center"
+                        render: "Label"
+                        source: "state"
+                        valign: "center"

@@ -1,0 +1,11 @@
+screen:
+  name: "WizardSummary"
+  children:
+    - include:
+        file: "screenpart_LCDBackground"
+        position: "0,0"
+        size: "$size"
+    - include:
+        file: "screenpart_WizardSummary"
+        position: "0,0"
+        size: "$size"
